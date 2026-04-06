@@ -1,0 +1,84 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Adoção de Cães</title>
+</head>
+<body>
+    <h1>Formulário de Adoção de Cães</h1>
+   
+    <form id="formAdocao">
+        
+        <label for="nome">Nome Completo:</label>
+            <input type="text" name="nome" id="nome" placeholder="Digite seu nome .">
+
+            <br> <br>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Digite seu email.">
+
+            <br> <br>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" name="telefone" id="telefone" placeholder="Digite seu telefone.">
+
+            <br> <br>
+
+            <label for="cpf">CPF:</label>
+            <input type="text" name="cpf" id="cpf" placeholder="Digite seu CPF.">
+
+            <br> <br>
+
+            <label for="idade">Idade:</label>
+            <input type="number" name="idade" id="idade" placeholder="Digite sua idade.">
+
+            <br> <br>
+
+            <label for="cidade">Cidade:</label>
+            <input type="text" name="cidade" id="cidade" placeholder="Digite sua cidade.">
+           
+            <br> <br>
+        
+            <label for="moradia">Moradia:</label>
+            <select name="moradia" id="moradia">
+                <option value="">Selecione</option>
+                <option value="casa">Casa</option>
+                <option value="apartamento">Apartamento</option>
+            </select>
+
+            <br> <br>
+
+            <label for="quintal">Possui Quintal?</label>
+            <input type="radio" name="quintal" value="sim">Sim
+            <input type="radio" name="quintal" value="nao">Não
+
+            <br> <br>
+
+            <label for="pets">Já teve pets antes?</label>
+            <input type="radio" name="pets" value="sim">Sim
+            <input type="radio" name="pets" value="nao">Não
+
+            <br> <br>
+
+            <label for="horas">Quantas horas o animal ficará sozinho por dia?</label>
+            <input type="number" name="horas" id="horas" placeholder="Digite as horas.">
+
+            <br> <br>
+
+            <label for="motivo">Qual o motivo da adoção?</label>
+            <textarea name="motivo" id="motivo" placeholder="Descreva o motivo da adoção."></textarea>
+
+            <br> <br>
+
+            <label for="termo">Aceita do termo de responsabilidade?</label>
+            <input type="checkbox" name="termo" id="termo"> Sim, aceito os termos de responsabilidade.
+           
+            <br> <br>
+            <button type="submit">Enviar</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
