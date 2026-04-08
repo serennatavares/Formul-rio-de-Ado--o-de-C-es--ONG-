@@ -32,6 +32,11 @@
 
         <br> <br>
 
+        <label for="salario">Salário:</label>
+        <input type="number" name="salario" id="salario" placeholder="Digite seu salário.">
+
+        <br> <br>
+
         <label for="idade">Idade:</label>
         <input type="number" name="idade" id="idade" placeholder="Digite sua idade.">
 
@@ -51,25 +56,24 @@
 
         <br> <br>
 
+        <label for="aceitaPet">Seu apartamento aceita pets?</label>
+        <input type="radio" name="aceitaPet" value="sim">Sim
+        <input type="radio" name="aceitaPet" value="nao">Não
+        <input type="radio" name="aceitaPet" value="naoApartamento">Não moro em apartamento
+
+        <br> <br>
+
         <label for="quintal">Possui Quintal?</label>
         <input type="radio" name="quintal" value="sim">Sim
         <input type="radio" name="quintal" value="nao">Não
+        <input type="radio" name="quintalseguro" id="naoCasa">Não moro em casa
 
-        <br><br>
+        <br> <br>
 
-        <div id="campoPermite" style="display: none;">
-            <label>O apartamento permite animais?</label>
-            <input type="radio" name="permite" value="sim">Sim
-            <input type="radio" name="permite" value="nao">Não
-        </div>
-
-        <br>
-
-        <div id="campoQuintal" style="display: none;">
-            <label>O quintal é seguro?</label>
-            <input type="radio" name="quintalSeguro" value="sim">Sim
-            <input type="radio" name="quintalSeguro" value="nao">Não
-        </div>
+        <label for="quintalSeguro">O quintal é seguro?</label>
+        <input type="radio" name="quintalSeguro" value="sim">Sim
+        <input type="radio" name="quintalSeguro" value="nao">Não
+        <input type="radio" name="quintalseguro" id="naoCasa">Não moro em casa
 
         <br> <br>
 
@@ -85,8 +89,12 @@
         <br> <br>
 
         <label for="motivo">Qual o motivo da adoção?</label>
-        <textarea name="motivo" id="motivo"
-            placeholder="Descreva o motivo da adoção sem ser de forma genérica."></textarea>
+        <textarea name="motivo" id="motivo" placeholder="Descreva o motivo da adoção sem ser de forma genérica."></textarea>
+
+        <br> <br>
+
+        <label for="decisao">Quando você decidiu que adotaria um animal?</label>
+        <input type="text" name="decisao" id="decisao" placeholder="Digite quando decidiu adotar.">
 
         <br> <br>
 
@@ -100,6 +108,7 @@
 
     <div id="resultado"></div>
 
+    <img id="gif-flutuante" src="assets/gif.gif" alt="Gif">
     <script src="scripts/script.js"></script>
 </body>
 
