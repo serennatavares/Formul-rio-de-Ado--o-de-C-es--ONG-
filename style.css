@@ -1,0 +1,27 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url(assets/fundo.jpg);
+    font-size: 20px;
+}
+
+form {
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #e9a64f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+h1 {
+  text-align: center;
+}
